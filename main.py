@@ -1,6 +1,6 @@
 import os
 
-# Do Not Cut Your Bangs, first draft after team review.
+# Do Not Cut Your Bangs, revised after team review.
 ENTRY = "Don't cut your own bangs. You're not entering a new era, you're just tired."
 
 
